@@ -1,26 +1,42 @@
-@import "tailwindcss";
+/* Import Tailwind CSS framework.  
+   This pulls in Tailwind's preflight reset (normalizes default browser styles)  
+   and the utility classes (like p-4, text-red-500, grid, etc.). */
+@import "tailwindcss"; /* pulls in preflight + utilities */
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+/* Apply smooth scrolling to all elements.  
+   This makes anchor links (#section) and scrollIntoView() animations glide  
+   instead of jumping instantly. Improves UX on one-page layouts. */
+* {
+    scroll-behavior: smooth;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+/* Put this inside Tailwind's base layer so it loads in the right order.  
+   Removes the little up/down arrows inside <input type="number">  
+   in WebKit browsers (Chrome, Safari). Useful if you want a clean custom design  
+   or don’t want users incrementing with spinners. */
+@layer base {
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+/* Hide scrollbars in WebKit browsers (Chrome, Safari).  
+   Page is still scrollable, but scrollbars are invisible.  
+   Use this only if you want a super clean/minimal look.  
+   ⚠️ Accessibility trade-off: users might not realize scrolling is possible. */
+::-webkit-scrollbar {
+  display: none;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme {
+     /* Max Width */
+  --container-main: 1280px;
+
+  /* Main Spacing */
+  --spacing-main: 48px;
 }
