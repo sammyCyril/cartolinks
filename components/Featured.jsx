@@ -5,6 +5,7 @@ import { features as featuresData } from "@/app/data/featuredData";
 import Link from "next/link";
 import useToggle from "@/app/hooks/useToggle";
 import { ChevronDown } from "lucide-react";
+import { HeadsetIcon } from "lucide-react";
 
 function Features() {
 	const { toggle, toggleState } = useToggle();
@@ -16,10 +17,10 @@ function Features() {
 			<div className='flex justify-between'>
 				<h2 className='text-2xl font-bold '>Generate</h2>
 				<Button
-					className='flex gap-1  bg-primary items-center px-2'
+					className='flex gap-1  bg-white items-center px-2'
 					onClick={toggleState}>
-					<ChevronDown className='text-accent-text dark:text-primary-text ' />
-					<p className='text-sm text-accent-text dark:text-primary-text '>
+					<ChevronDown className='text-blue-700' />
+					<p className='text-sm text-blue-700'>
 						{toggle === false ? "Show all" : "Hide"}
 					</p>
 				</Button>
@@ -40,7 +41,7 @@ function Features() {
 							<h3 className='text-md font-bold '>
 								{feat.title}{" "}
 								{feat?.status && (
-									<span className='bg-blue-background py-0.5 px-1 text-primary rounded-3xl text-xs'>
+									<span className='bg-blue-700 py-0.5 px-1 text-white rounded-3xl text-xs'>
 										{feat?.status}
 									</span>
 								)}
@@ -54,8 +55,22 @@ function Features() {
 						</Link>
 					</div>
 				))}
+
 			</section>
+			<div className="flex justify-between text-1xl">
+				<h2 className='text-2xl font-bold '>Gallery</h2>
+				  <div className="flex items-end gap-2 justify-between">
+				<div className="flex items-center text-black  gap-1 text-sm bg-gray-100 px-3 py-2 hover:bg-white transition rounded-lg">
+					<HeadsetIcon className="w-4 h-4" /> Gallery
+					
+				</div>
+				<div className="flex items-center text-black gap-1 text-sm bg-gray-100 px-3 py-2 hover:bg-white transition rounded-lg">
+					<HeadsetIcon className="w-4 h-4" /> Support
+				</div>
+				  </div>
+			</div>
 		</section>
+		
 	);
 }
 
