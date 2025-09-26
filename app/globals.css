@@ -21,7 +21,3 @@
   --container-main: 1280px;
   --spacing-main: 48px;
 }
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;

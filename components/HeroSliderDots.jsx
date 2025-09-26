@@ -1,8 +1,5 @@
 "use client";
-
 import { useSlider } from "./SliderContext";
-
-
 
 function HeroSliderDots() {
 	const { curSlide, maxSlide: totalSlides } = useSlider();

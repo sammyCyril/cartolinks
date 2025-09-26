@@ -1,26 +1,59 @@
-import img from "@/public/heroimg.png";
-import img2 from "@/public/heroimg2.jpg";
-
+const img = "/bg3.jpg";
+const img2 = "/bg1.jpg";
 
 const slider = [
+  {
+    img,
+    title: "WAN 2.2",
+    subtitle: "WAN 2.2 Image generation",
+    description:"Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra realistic textures.",
+    btnText: "Try WAN 2.2",
+    miniText: "New Image Model",
+  },
+  {
+    img: img2,
+    title: "Open Source AI",
+    subtitle: "Flux.1 Krea",
+    description: "We're making the weights to our FLUX.1 krea model open source. Download and run model weights, read the technical report or generate with it in krea image.",
+    btnText: "Try Krea",
+    miniText: "Open Source Model",
+  },
+  {
+    img,
+    title: "Realtime Mode",
+    subtitle: "Live Rendering",
+    description:
+      "Switch into realtime rendering and collaborate with your team as generates images live in the workspace.",
+    btnText: "Go Realtime",
+    miniText: "Collaboration Feature",
+  },
     {
-        img,
-        title: "WAN 2.2",
-        subtitle: "WAN 2.2 Image generation",
-        description:
-            "Generate complex images with the brand new and powerful WAN 2.2 model. Exceptional prompt adherence and ultra realistic textures.",
-        btnText: "Try WAN 2.2",
-        miniText: "New Image Model",
-    },
+    img,
+    title: "Realtime Mode",
+    subtitle: "Live Rendering",
+    description:
+      "Switch into realtime rendering and collaborate with your team as generates images live in the workspace.",
+    btnText: "Go Realtime",
+    miniText: "Collaboration Feature",
+  },
     {
-        img: img2,
-        title: "OPEN SOURCE",
-        subtitle: "Flux.1 Krea",
-        description:
-            "We're making the weights to our FLUX.1 krea model open source. Download and run model weights, read the technical report or generate with it in krea image.",
-        btnText: "Flux 1",
-        miniText: "Open Source Model",
-    },
+    img,
+    title: "Realtime Mode",
+    subtitle: "Live Rendering",
+    description:
+      "Switch into realtime rendering and collaborate with your team as generates images live in the workspace.",
+    btnText: "Go Realtime",
+    miniText: "Collaboration Feature",
+  },
+    {
+    img,
+    title: "Realtime Mode",
+    subtitle: "Live Rendering",
+    description:
+      "Switch into realtime rendering and collaborate with your team as generates images live in the workspace.",
+    btnText: "Go Realtime",
+    miniText: "Collaboration Feature",
+  }
 ];
 
 export default slider;

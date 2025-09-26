@@ -23,7 +23,6 @@ function HeroSlides() {
 							alt='hero image'
 							fill
 							quality={100}
-							placeholder='blur'
 							className='object-cover rounded-3xl'
 						/>
 						<div className='text-white relative z-50 max-w-full grid h-full'>

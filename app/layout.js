@@ -9,13 +9,12 @@ const openSans = Open_Sans({
 
 export const metadata = {
   title: "Cartolinks",
-  description: "cartolinks project",
+  description: "Tech Internship Application",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      {/* ThemeProvider must wrap the body */}
       <body className={openSans.className}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
           {children}

@@ -1,6 +1,5 @@
 import Logo from "@/app/ui/Logo";
 
-
 function Footer() {
 	return (
 		<footer className='bg-black text-white dark:bg-[#2A2E3A] py-5 '>

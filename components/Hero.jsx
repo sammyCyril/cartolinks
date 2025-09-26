@@ -1,5 +1,3 @@
-
-
 import HeroSliderBtn from "./HeroSliderBtn";
 import HeroSliderDots from "./HeroSliderDots";
 import HeroSlides from "./HeroSlides";
